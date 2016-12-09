@@ -9,6 +9,9 @@
 ## Spotlight
 
 * Compléter notre ontologies avec les types de catastrophes (et leurs synonymes) ainsi que les algos
+* Comment récupère-t-on les dates ?
+* Quand il n'y a qu'une date ? Avant, Après ?
+* Quand il n'y a pas de date ? Proposer ?
 * Extraction des termes avec notre ontologie + les Places de DBPedia
 
 ## Traitement
